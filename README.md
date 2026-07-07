@@ -4,6 +4,22 @@ An intelligent, production-ready fullstack application that allows users to uplo
 
 ---
 
+## 📸 Application Screenshots
+
+### 1. CRM Leads Management Dashboard
+![CRM Leads Management Dashboard](screenshots/dashboard_manage.png)
+
+### 2. Live Analytics Dashboard
+![Live Analytics Dashboard](screenshots/dashboard_analytics.png)
+
+### 3. Organization & Team Members View
+![Organization & Team Members View](screenshots/dashboard_team.png)
+
+### 4. Smart AI-Powered CSV Importer
+![AI-Powered CSV Importer](screenshots/import_modal_step1.png)
+
+---
+
 ## 🌟 Key Features
 
 ### Frontend (Next.js / TypeScript / Vanilla CSS)
@@ -34,20 +50,25 @@ An intelligent, production-ready fullstack application that allows users to uplo
 grow_easy/
 ├── backend/
 │   ├── src/
-│   │   ├── services/ai.ts       # AI batch processing & mock mapper
-│   │   └── server.ts            # Express server & API routes
+│   │   ├── prompts/             # System instruction prompt crmPrompt.ts
+│   │   ├── routes/              # Express endpoint router importRoutes.ts
+│   │   ├── services/            # csvParser, aiMapper, and batchProcessor
+│   │   ├── app.ts               # Express configuration
+│   │   └── server.ts            # Server boot entry point
 │   ├── package.json
 │   ├── tsconfig.json
 │   └── Dockerfile
 ├── frontend/
 │   ├── src/
 │   │   ├── app/
-│   │   │   ├── components/      # ImportModal & LeadsTable
+│   │   │   ├── components/      # UploadBox, PreviewTable, ResultTable, Loader, Navbar, LeadsTable
 │   │   │   ├── layout.tsx
-│   │   │   └── page.tsx         # Dashboard UI shell
+│   │   │   └── page.tsx         # Dashboard tabs shell
+│   │   ├── services/            # api.ts fetch callers
 │   │   └── styles/              # Vanilla globals, dashboard & modal CSS
 │   ├── package.json
 │   └── Dockerfile
+├── screenshots/                 # Application screenshots
 ├── docker-compose.yml
 ├── sample_crm_leads.csv          # Perfect template CSV
 ├── sample_facebook_leads.csv     # Messy headers & multiple details CSV
