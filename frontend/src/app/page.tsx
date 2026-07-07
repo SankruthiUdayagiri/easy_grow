@@ -4,7 +4,7 @@ import React, { useState, useEffect } from 'react';
 import { 
   LayoutDashboard, Users, UserCheck, Award, ArrowUpRight, 
   BarChart2, ShieldAlert, Settings, Sun, Moon, Database, 
-  UploadCloud, Plus, UserPlus, Link2, Settings2, Sparkles, Check
+  UploadCloud, Plus, UserPlus, Link2, Settings2, Sparkles, Check, X
 } from 'lucide-react';
 import LeadsTable from './components/LeadsTable';
 import ImportModal from './components/ImportModal';
@@ -461,7 +461,7 @@ export default function Home() {
             {leadAddedMsg && (
               <div className="selected-file-panel animate-fade-in" style={{ backgroundColor: 'rgba(22, 163, 74, 0.05)', borderColor: 'rgba(22, 163, 74, 0.15)', color: 'var(--text-status-good)', marginBottom: '20px' }}>
                 <div className="file-info-group">
-                  <CheckCircle2 size={18} />
+                  <Check size={18} />
                   <span>{leadAddedMsg}</span>
                 </div>
               </div>
