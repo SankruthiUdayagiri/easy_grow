@@ -75,7 +75,7 @@ export default function Home() {
     { field: 'possession_time', label: 'Possession Time', type: 'Text/Date', required: false, status: 'Active' }
   ]);
 
-  const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
+  const API_URL = typeof window !== 'undefined' ? '' : (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000');
 
   // Load theme and fetch initial leads list
   useEffect(() => {

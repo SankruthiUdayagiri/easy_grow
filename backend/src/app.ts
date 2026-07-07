@@ -8,10 +8,7 @@ dotenv.config();
 const app = express();
 
 // Configure CORS middleware
-app.use(cors({
-  origin: '*', // Allow all origins in dev
-  methods: ['GET', 'POST', 'DELETE', 'OPTIONS'],
-}));
+app.use(cors());
 
 // Setup JSON body limits
 app.use(express.json({ limit: '10mb' }));
